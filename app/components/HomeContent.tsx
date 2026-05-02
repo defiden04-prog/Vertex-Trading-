@@ -29,16 +29,20 @@ export default function HomeContent() {
     <div className="flex h-screen flex-col overflow-hidden bg-[var(--bg-primary)]">
       <Header />
       <MarketTicker />
-      <main className="flex min-h-0 flex-1 flex-col gap-4 overflow-hidden p-4 lg:flex-row">
-        <aside className="hidden min-h-0 w-60 shrink-0 xl:flex xl:flex-col">
-          <OrderBook />
-        </aside>
-        <div className="flex min-h-0 min-w-0 flex-1 flex-col">
+      <main className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-4 lg:flex-row lg:overflow-hidden">
+        <div className="flex min-h-[400px] min-w-0 shrink-0 flex-col lg:min-h-0 lg:flex-1">
           <Chart />
         </div>
-        <aside className="flex min-h-0 shrink-0 flex-col gap-4 overflow-hidden lg:w-96">
-          <MarketList />
-          <OrderPanel />
+        <aside className="flex min-h-[400px] w-full shrink-0 flex-col lg:hidden xl:flex xl:w-60 xl:min-h-0 xl:shrink-0">
+          <OrderBook />
+        </aside>
+        <aside className="flex shrink-0 flex-col gap-4 lg:w-96 lg:min-h-0 lg:overflow-hidden">
+          <div className="flex min-h-[300px] shrink-0 flex-col lg:min-h-0 lg:flex-1">
+            <MarketList />
+          </div>
+          <div className="shrink-0">
+            <OrderPanel />
+          </div>
         </aside>
       </main>
     </div>

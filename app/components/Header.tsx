@@ -56,8 +56,8 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex h-14 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4">
-      <div className="flex items-center gap-8">
+    <header className="flex h-14 shrink-0 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 overflow-x-auto">
+      <div className="flex items-center gap-4 md:gap-8">
         <Link href="/" className="flex items-center gap-2">
           <span className="text-xl font-bold tracking-tight text-[var(--accent-cyan)]">
             Vertex
